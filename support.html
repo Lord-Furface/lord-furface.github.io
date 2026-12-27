@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support – Svensk Web Radio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --card: #f5f5f7;
+      --text: #1d1d1f;
+      --muted: #55555a;
+      --accent: #007aff;
+      --border: rgba(0, 0, 0, 0.08);
+      --button-bg: #007aff;
+      --button-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0d;
+        --card: #16161a;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #40c4ff;
+        --border: rgba(255, 255, 255, 0.1);
+        --button-bg: #0a84ff;
+        --button-text: #ffffff;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0;
+      margin-bottom: 2rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 0;
+    }
+    h3 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+      margin-top: 1.15rem;
+    }
+    h3:first-of-type {
+      margin-top: 0.5rem;
+    }
+    p {
+      margin-top: 0.35rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.7rem 1.25rem;
+      background: var(--button-bg);
+      color: var(--button-text);
+      font-weight: 600;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    .cta-button:hover {
+      opacity: 0.9;
+      text-decoration: none;
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin-bottom: 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Support</h1>
+    <p class="subtitle">Svensk Web Radio &middot; Hjälp, vanliga frågor och kontakt</p>
+
+    <section>
+      <h2>Kontakta oss</h2>
+      <p>
+        Behöver du hjälp med appen, har du hittat en trasig radioström eller har du förslag på förbättringar?
+        Skicka gärna ett mejl så återkommer vi så snart som möjligt.
+      </p>
+      <p>
+        <a class="cta-button" href="mailto:support.ahlgren@gmail.com?subject=Support%20%E2%80%93%20Svensk%20Web%20Radio">
+          Mejla support.ahlgren@gmail.com
+        </a>
+      </p>
+      <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 0;">
+        Tips: Ange gärna vilken enhet och iOS-version du använder, samt namnet på radiostationen om ärendet gäller uppspelning.
+      </p>
+    </section>
+
+    <section>
+      <h2>Vanliga frågor</h2>
+
+      <h3>En radiostation startar inte eller tappar ljudet</h3>
+      <p>
+        Alla kanaler strömmas direkt från respektive radiostations publika ljudström via Radio Browser API.
+        Om en kanal tillfälligt inte svarar, dra nedåt i kanallistan för att uppdatera strömmarna eller prova igen om en stund.
+        Appen buffrar automatiskt upp till 30 sekunder framåt för jämnare uppspelning vid svag täckning.
+      </p>
+
+      <h3>Hur startar jag radion automatiskt när bilen ansluter via Bluetooth?</h3>
+      <p>
+        Öppna Apples app <strong>Genvägar</strong> &rarr; <strong>Automatisering</strong> &rarr; <strong>+</strong> &rarr; <strong>Bluetooth</strong>.
+        Välj bilens ljudsystem, välj <em>Kör omedelbart</em> och lägg till åtgärden
+        <strong>Spela senaste radiostationen</strong> eller <strong>Spela favoritstation</strong> från Svensk Web Radio.
+      </p>
+
+      <h3>Hur fungerar Billäget?</h3>
+      <p>
+        Tryck på bilikonen längst upp till vänster i appen för att öppna Billäget.
+        Skärmen hålls då vaken automatiskt i ett bländfritt mörkt tema med extra stora knappar,
+        snabbval för dina favoriter och utan annonser under körning.
+      </p>
+
+      <h3>Var sparas mina favoritstationer?</h3>
+      <p>
+        Dina favoriter och tema-inställningar sparas enbart lokalt på din enhet. Inget konto krävs.
+      </p>
+
+      <h3>Hur ändrar jag inställningar för annonser och integritet?</h3>
+      <p>
+        Du kan när som helst uppdatera ditt samtycke via integritetsikonen längst upp i appen,
+        eller ändra spårningsval under iPhone-inställningar &rarr; <em>Integritet och säkerhet &rarr; Spårning</em>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Integritetspolicy</h2>
+      <p style="margin-bottom: 0;">
+        Information om hur appen hanterar lokal lagring, radioströmmar och Google AdMob hittar du i vår
+        <a href="svensk-web-radio-privacy.html">integritetspolicy</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Svensk Web Radio
+    </footer>
+  </main>
+</body>
+</html>
