@@ -198,6 +198,55 @@
       color: var(--text);
     }
 
+    .support-card {
+      margin-top: 1.5rem;
+      background: var(--surface);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--surface-border);
+      border-radius: 24px;
+      padding: 1.5rem 1.75rem;
+      box-shadow: var(--surface-shadow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .support-card h2 {
+      font-size: 1.1rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.2rem;
+    }
+
+    .support-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .btn-coffee {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #ffdd00;
+      color: #0f172a;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 650;
+      padding: 0.65rem 1.2rem;
+      border-radius: 999px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(255, 221, 0, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-coffee:hover {
+      background: #ffe433;
+      transform: translateY(-1px);
+    }
+
     footer {
       border-top: 1px solid var(--divider);
       padding: 1.5rem;
@@ -254,9 +303,12 @@
           <a class="text-link" href="/perrongen/support.html">Support</a>
           <a class="text-link" href="/perrongen/privacy.html">Integritetspolicy</a>
         </div>
+      </article>
+
+      <article class="card">
         <div class="card-header">
           <div class="app-icon">
-            <img src="/SWR/icon.png" alt="SWR">
+            <img src="/SWR/icon.png" alt="Svensk Web Radio">
           </div>
           <div>
             <h2>Svensk Web Radio</h2>
@@ -272,6 +324,16 @@
           <a class="text-link" href="/SWR/privacy.html">Integritetspolicy</a>
         </div>
       </article>
+    </section>
+
+    <section class="support-card">
+      <div>
+        <h2>Gillar du apparna?</h2>
+        <p>Apparna byggs på fritiden. Bjud gärna på en kaffe om du vill stötta fortsatt utveckling.</p>
+      </div>
+      <a class="btn-coffee" href="https://buymeacoffee.com/ahlgren" target="_blank" rel="noopener">
+        ☕ Buy Me a Coffee
+      </a>
     </section>
   </main>
 
