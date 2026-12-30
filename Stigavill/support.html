@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support – Stigavill</title>
+  <meta name="description" content="Help, frequently asked questions, and support contact for Stigavill on iOS and iPadOS.">
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --bg-glow-1: rgba(56, 132, 255, 0.16);
+      --bg-glow-2: rgba(245, 176, 65, 0.14);
+      --surface: rgba(255, 255, 255, 0.68);
+      --surface-border: rgba(255, 255, 255, 0.85);
+      --surface-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0071e3;
+      --accent-hover: #005bb5;
+      --pill-bg: rgba(15, 23, 42, 0.06);
+      --divider: rgba(15, 23, 42, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070b14;
+        --bg-glow-1: rgba(56, 132, 255, 0.22);
+        --bg-glow-2: rgba(245, 176, 65, 0.14);
+        --surface: rgba(22, 30, 48, 0.58);
+        --surface-border: rgba(255, 255, 255, 0.12);
+        --surface-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #3b9eff;
+        --accent-hover: #60b2ff;
+        --pill-bg: rgba(255, 255, 255, 0.08);
+        --divider: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 85% 20%, var(--bg-glow-2), transparent 40%);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+      flex: 1;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--pill-bg);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      transition: opacity 0.15s ease;
+    }
+
+    .back-link:hover {
+      opacity: 0.8;
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #10292f, #071316);
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--surface-border);
+      border-radius: 24px;
+      padding: 1.85rem 2rem;
+      box-shadow: var(--surface-shadow);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.65rem;
+    }
+
+    p {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+      margin-top: 1.25rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 600;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .email-plain {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .tip {
+      margin-top: 1rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    details {
+      padding: 1rem 0;
+      border-top: 1px solid var(--divider);
+    }
+
+    details:first-of-type {
+      margin-top: 0.5rem;
+    }
+
+    details:last-of-type {
+      padding-bottom: 0;
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 0.65rem;
+      padding-right: 1.5rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--divider);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 520px) {
+      .card {
+        padding: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="top-nav">
+      <a class="back-link" href="/">← ahlgren.me</a>
+      <a class="back-link" href="/stigavill/privacy.html">Privacy Policy</a>
+    </nav>
+
+    <header class="app-header">
+      <div class="app-icon">
+        <img src="/stigavill/icon.png" alt="Stigavill">
+      </div>
+      <div>
+        <h1>Support</h1>
+        <p class="subtitle">Help, bug reports, and feedback for Stigavill</p>
+      </div>
+    </header>
+
+    <div class="stack">
+      <section class="card">
+        <h2>Contact Support</h2>
+        <p>
+          Found a bug, have a feature idea, or need help with the game? Send an email and I will get back to you as soon as possible.
+        </p>
+        <div class="contact-actions">
+          <a class="btn-primary" href="mailto:support.ahlgren@gmail.com?subject=Support%20%E2%80%93%20Stigavill">Send Email</a>
+          <span class="email-plain">support.ahlgren@gmail.com</span>
+        </div>
+        <p class="tip">
+          Tip: Please include your iPhone or iPad model, iOS version, and the level number if you are reporting a gameplay issue.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+          <summary>How do I guide my explorer through the labyrinth?</summary>
+          <p>
+            Touch and drag anywhere on the maze screen to move smoothly in that direction. Your speed adjusts gently based on how far you drag, and you can reverse or queue turns effortlessly through corridors.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I unlock outfits, trails, and gallery artworks?</summary>
+          <p>
+            Collect glowing shards and puzzle pieces inside each maze or complete the Daily Maze. Visit the <strong>Studio</strong> to preview and unlock hats, outfits, beards, eyewear, and complete mythic sets, or check the <strong>Shop</strong> for magical trails. Collecting puzzle pieces unveils 8 mythological artworks in the <strong>Gallery</strong>.
+          </p>
+        </details>
+
+        <details>
+          <summary>Does my progress sync across iPhone and iPad?</summary>
+          <p>
+            Yes! Your progress—including levels, shards, outfits, trails, and unveiled artworks—automatically syncs via iCloud Key-Value Storage as long as both devices are signed into the same Apple Account with iCloud enabled.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can I play Stigavill offline?</summary>
+          <p>
+            Yes, all standard labyrinths, the Daily Maze, Character Studio, and Gallery work completely offline. An internet connection is only needed for iCloud sync and optional rewarded ads.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do rewarded ads work?</summary>
+          <p>
+            Ads in Stigavill are 100% optional. You only see a short rewarded ad when you explicitly tap a reward button (such as claiming bonus shards in the Shop or continuing a level).
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I adjust music, sound effects, or haptics?</summary>
+          <p>
+            Tap the audio icon in the top bar on the Home screen to adjust background music volume, sound effects volume, and haptic feedback independently at any time.
+          </p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 ahlgren.me · <a href="/stigavill/privacy.html">Privacy Policy</a> · <a href="mailto:support.ahlgren@gmail.com">support.ahlgren@gmail.com</a>
+  </footer>
+</body>
+</html>
