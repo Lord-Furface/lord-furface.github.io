@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Stigavill</title>
+  <meta name="description" content="Privacy Policy for Stigavill on iPhone, iPad, Mac, and Apple TV.">
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --bg-glow-1: rgba(56, 132, 255, 0.16);
+      --bg-glow-2: rgba(245, 176, 65, 0.16);
+      --surface: rgba(255, 255, 255, 0.68);
+      --surface-border: rgba(255, 255, 255, 0.85);
+      --surface-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #b87414;
+      --accent-hover: #965d0d;
+      --pill-bg: rgba(15, 23, 42, 0.06);
+      --divider: rgba(15, 23, 42, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070d0d;
+        --bg-glow-1: rgba(98, 217, 198, 0.16);
+        --bg-glow-2: rgba(242, 184, 71, 0.16);
+        --surface: rgba(18, 28, 28, 0.64);
+        --surface-border: rgba(255, 255, 255, 0.12);
+        --surface-shadow: 0 18px 42px rgba(0, 0, 0, 0.48);
+        --text: #f1f5f9;
+        --muted: #9eb0b0;
+        --accent: #f2b847;
+        --accent-hover: #ffd070;
+        --pill-bg: rgba(255, 255, 255, 0.08);
+        --divider: rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 10%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 85% 20%, var(--bg-glow-2), transparent 40%);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 3rem;
+      flex: 1;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--pill-bg);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      transition: opacity 0.15s ease;
+    }
+
+    .back-link:hover {
+      opacity: 0.8;
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #16302b, #0b1616);
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .app-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .updated {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--surface-border);
+      border-radius: 24px;
+      padding: 2rem;
+      box-shadow: var(--surface-shadow);
+    }
+
+    .section + .section {
+      margin-top: 1.75rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--divider);
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    p + p {
+      margin-top: 0.75rem;
+    }
+
+    ul {
+      margin-top: 0.6rem;
+      padding-left: 1.25rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    li + li {
+      margin-top: 0.4rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--divider);
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    @media (max-width: 520px) {
+      .card {
+        padding: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="top-nav">
+      <a class="back-link" href="/">← ahlgren.me</a>
+      <a class="back-link" href="/stigavill/support.html">Support</a>
+    </nav>
+
+    <header class="app-header">
+      <div class="app-icon">
+        <img src="/stigavill/icon.png" alt="Stigavill">
+      </div>
+      <div>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Stigavill · Last updated December 31, 2026</p>
+      </div>
+    </header>
+
+    <article class="card">
+      <section class="section">
+        <h2>Summary</h2>
+        <p>
+          Stigavill is designed with respect for your privacy. The game does not require a developer account, and the developer does not collect, store, or sell your personal information on any external servers.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Local Storage &amp; iCloud Sync</h2>
+        <p>
+          Your game progress — including current level, attempts, amber shards, unlocked trails, wanderer wardrobe &amp; torches, gallery rune pieces, daily maze streaks, achievements, and audio preferences — is saved locally on your device.
+        </p>
+        <p>
+          If you are signed in to iCloud, Stigavill also uses Apple's built-in <strong>iCloud Key-Value Storage</strong> to automatically sync and merge your game progress across your iPhone, iPad, Mac, and Apple TV. This synced data is tied solely to your private Apple Account and is never accessible to the developer.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Apple Game Center</h2>
+        <p>
+          Stigavill optionally integrates with <strong>Apple Game Center</strong> (GameKit) to record unlocked achievements if you are signed in to Game Center on your device. Game Center data is managed directly by Apple in accordance with <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Optional Rewarded Ads (iOS &amp; iPadOS)</h2>
+        <p>
+          Stigavill does not display forced banner or interstitial ads. On iOS and iPadOS, you may optionally choose to watch a rewarded video ad provided by <strong>Google AdMob</strong> — for example, to refill lives or double amber shards earned after completing a maze.
+        </p>
+        <p>
+          Depending on your choice in Apple's App Tracking Transparency (ATT) prompt and applicable regional consent settings, Google may process technical device information, IP address, or advertising identifiers to deliver and measure rewarded ads. You can change your tracking preference at any time in your device's <strong>Settings → Privacy &amp; Security → Tracking</strong>.
+        </p>
+        <p>
+          The macOS and tvOS versions of Stigavill do not include advertising SDKs. Learn more about how Google handles data in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>Permissions We Do Not Request</h2>
+        <p>Stigavill never requests access to your:</p>
+        <ul>
+          <li>Location or GPS data</li>
+          <li>Camera, microphone, or photo library</li>
+          <li>Contacts, calendar, or health data</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Contact</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how Stigavill handles data, please email
+          <a href="mailto:support.ahlgren@gmail.com?subject=Privacy%20%E2%80%93%20Stigavill">support.ahlgren@gmail.com</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 ahlgren.me · <a href="/stigavill/support.html">Support</a> · <a href="mailto:support.ahlgren@gmail.com">support.ahlgren@gmail.com</a>
+  </footer>
+</body>
+</html>
